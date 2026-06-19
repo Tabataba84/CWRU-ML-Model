@@ -3,7 +3,7 @@
 This project focuses on **Predictive Maintenance** and fault diagnosis of electric motor bearings using the famous **Case Western Reserve University (CWRU)** bearing dataset. Vibration signals are processed in both time and frequency domains to detect different types of bearing faults.
 
 ### Project Structure
-DS_Project_P2_[810102475]/
+
 ├── database/
 │   └── cwru_dataset.db
 ├── processed_data/
