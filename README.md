@@ -1,6 +1,3 @@
-# DS_Project_P2_[Your Student Number]
-
-## Phase 2: Bearing Fault Diagnosis using Vibration Signals (CWRU Dataset)
 
 ### Project Overview
 This project focuses on **Predictive Maintenance** and fault diagnosis of electric motor bearings using the famous **Case Western Reserve University (CWRU)** bearing dataset. Vibration signals are processed in both time and frequency domains to detect different types of bearing faults.
